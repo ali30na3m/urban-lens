@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.33778, 35.69944]
+      },
+      "properties": {
+        "id": "azadi-tower",
+        "name": "Azadi Tower",
+        "category": "Culture",
+        "district": "Azadi Square",
+        "description": "White stone arches mark the western gateway to Tehran.",
+        "article": "https://en.wikipedia.org/wiki/Azadi_Tower"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.40929, 35.77824]
+      },
+      "properties": {
+        "id": "mellat-park",
+        "name": "Mellat Park",
+        "category": "Parks",
+        "district": "Vanak",
+        "description": "A large north Tehran park with a lake and paths near Valiasr Street.",
+        "article": "https://en.wikipedia.org/wiki/Mellat_Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4204, 35.7545]
+      },
+      "properties": {
+        "id": "tabiat-bridge",
+        "name": "Tabiat Bridge",
+        "category": "Culture",
+        "district": "Abbasabad",
+        "description": "This pedestrian bridge connects Abo Atash Park and Taleghani Park across Modarres Expressway.",
+        "article": "https://en.wikipedia.org/wiki/Tabiat_Bridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.43435, 35.75237]
+      },
+      "properties": {
+        "id": "national-library-of-iran",
+        "name": "National Library of Iran",
+        "category": "Libraries",
+        "district": "Abbasabad",
+        "description": "The national library occupies a purpose-built campus in the Abbasabad hills.",
+        "article": "https://en.wikipedia.org/wiki/National_Library_and_Archives_of_Iran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.43395, 35.80438]
+      },
+      "properties": {
+        "id": "tajrish-metro-station",
+        "name": "Tajrish Metro Station",
+        "category": "Transit",
+        "district": "Tajrish",
+        "description": "The northern terminus of Metro Line 1 serves Tajrish Square and its bazaar.",
+        "article": "https://en.wikipedia.org/wiki/Tajrish_Metro_Station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.42028, 35.67972]
+      },
+      "properties": {
+        "id": "golestan-palace",
+        "name": "Golestan Palace",
+        "category": "Culture",
+        "district": "Arg Square",
+        "description": "Courtyards and tiled halls form a historic palace complex near the Grand Bazaar.",
+        "article": "https://en.wikipedia.org/wiki/Golestan_Palace"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3915, 35.7113]
+      },
+      "properties": {
+        "id": "laleh-park",
+        "name": "Laleh Park",
+        "category": "Parks",
+        "district": "Amirabad",
+        "description": "Tree-lined paths surround open lawns near two major museums.",
+        "article": "https://en.wikipedia.org/wiki/Laleh_Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3906, 35.7114]
+      },
+      "properties": {
+        "id": "tehran-museum-of-contemporary-art",
+        "name": "Tehran Museum of Contemporary Art",
+        "category": "Culture",
+        "district": "Amirabad",
+        "description": "A museum beside Laleh Park known for its windcatcher-inspired architecture.",
+        "article": "https://en.wikipedia.org/wiki/Tehran_Museum_of_Contemporary_Art"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.41667, 35.68333]
+      },
+      "properties": {
+        "id": "shahr-park",
+        "name": "Shahr Park",
+        "category": "Parks",
+        "district": "Sanglaj",
+        "description": "One of central Tehran\u2019s oldest parks, within walking distance of the historic district.",
+        "article": "https://en.wikipedia.org/wiki/Park-e_Shahr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4056, 35.7001]
+      },
+      "properties": {
+        "id": "city-theater",
+        "name": "City Theater",
+        "category": "Culture",
+        "district": "Valiasr Intersection",
+        "description": "A circular performing arts complex beside Daneshjoo Park.",
+        "article": "https://en.wikipedia.org/wiki/City_Theater_of_Tehran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4066, 35.7004]
+      },
+      "properties": {
+        "id": "daneshjoo-park",
+        "name": "Daneshjoo Park",
+        "category": "Parks",
+        "district": "Valiasr Intersection",
+        "description": "A compact urban park beside the City Theater.",
+        "article": "https://en.wikipedia.org/wiki/Daneshjoo_Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4214, 35.8085]
+      },
+      "properties": {
+        "id": "ferdows-garden",
+        "name": "Ferdows Garden",
+        "category": "Culture",
+        "district": "Tajrish",
+        "description": "A historic garden and mansion on Valiasr Street, home to the Cinema Museum.",
+        "article": "https://en.wikipedia.org/wiki/Ferdows_Garden"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4149, 35.6867]
+      },
+      "properties": {
+        "id": "malek-national-library",
+        "name": "Malek National Library",
+        "category": "Libraries",
+        "district": "Bagh-e Melli",
+        "description": "A library and museum preserving manuscripts and historical collections.",
+        "article": "https://en.wikipedia.org/wiki/Malek_National_Library_and_Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4318, 35.7569]
+      },
+      "properties": {
+        "id": "haqqani-metro-station",
+        "name": "Haqqani Metro Station",
+        "category": "Transit",
+        "district": "Abbasabad",
+        "description": "A Metro Line 1 station on the northern edge of Taleghani Park.",
+        "article": "https://en.wikipedia.org/wiki/Shahid_Haghani_Metro_Station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4159, 35.7551]
+      },
+      "properties": {
+        "id": "abo-atash-park",
+        "name": "Abo Atash Park",
+        "category": "Parks",
+        "district": "Abbasabad",
+        "description": "An urban park at the western approach to Tabiat Bridge.",
+        "article": "https://en.wikipedia.org/wiki/Ab-o-Atash_Park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4204, 35.6864]
+      },
+      "properties": {
+        "id": "imam-khomeini-metro-station",
+        "name": "Imam Khomeini Metro Station",
+        "category": "Transit",
+        "district": "Toopkhaneh",
+        "description": "A central interchange between Metro Lines 1 and 2.",
+        "article": "https://en.wikipedia.org/wiki/Imam_Khomeini_Metro_Station"
+      }
+    }
+  ]
+}
